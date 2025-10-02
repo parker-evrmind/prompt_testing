@@ -1,0 +1,17 @@
+# API Keys
+*apikey*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Results
+eval_results_*.json
+
+# OS
+.DS_Store

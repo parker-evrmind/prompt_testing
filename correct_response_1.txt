@@ -1,0 +1,109 @@
+{
+  "summary": "John Smith has been working with Sarah Langford and Emily Chen at Acme LLC on finalizing a Confidentiality Agreement for the Helix acquisition. John reviewed the agreement, coordinated with Helix's GC David Patel, and got the agreement signed. However, in a recent email, John noted that something else came up and they need to reopen the topic, so they plan to meet next week to discuss further.",
+  "noActionReason": null,
+  "tasks": [
+    {
+      "TaskDoerEmail": "johnsmith@clevermore.onmicrosoft.com",
+      "TaskMakerEmail": "sarah.langford@acmellc.com",
+      "title": "Review and sign Confidentiality Agreement for Helix acquisition",
+      "summary": "You reviewed the Confidentiality Agreement, coordinated with Helix's GC David Patel, and got the agreement signed. However, in a recent email you noted that something else came up and they need to reopen the topic, so you plan to meet with Sarah next week to discuss further.",
+      "importance": "high",
+      "urgency": "medium",
+      "dueDate": null,
+      "duration": 60,
+      "clientMatter": "Helix Acquisition",
+      "generalTopic": "contract review",
+      "specificTopic": "confidentiality agreement review",
+      "sourceEmailNumber": 1,
+      "linkedCalendarIndex": null,
+      "status": "in_progress",
+      "statusEmailNumber": 7,
+      "existingTaskIndex": null
+    },
+	{
+      "TaskDoerEmail": "johnsmith@clevermore.onmicrosoft.com",
+      "TaskMakerEmail": "sarah.langford@acmellc.com",
+      "title": "Let Sarah know about access to Helix background materials",
+      "summary": "Sarah Langford asked if you had gotten access to Helix's backgrond materials yet, but you did not acknowledge her question. You should follow up with her about this requirement.",
+      "importance": "medium",
+      "urgency": "low",
+      "dueDate": null,
+      "duration": 15,
+      "clientMatter": "Helix Acquisition",
+      "generalTopic": "materials",
+      "specificTopic": "background materials access",
+      "sourceEmailNumber": 1,
+      "linkedCalendarIndex": null,
+      "status": "not_replied",
+      "statusEmailNumber": 1,
+      "existingTaskIndex": null
+    }
+  ],
+  "calendar": [
+    {
+      "type": "meeting",
+      "title": "Discuss Helix Acquisition Confidentiality Agreement",
+      "parsedDateTime": {
+        "start": "next thursday at Noon",
+        "end": "next thursday at 1pm"
+      },
+      "location": null,
+      "attendees": [
+        "johnsmith@clevermore.onmicrosoft.com",
+        "sarah.langford@acmellc.com"
+      ],
+      "details": "John noted that it was necessary to reopen discussions on the Confidentiality Agreement for Helix acquisition",
+      "importance": "high",
+      "sourceEmailNumber": 7,
+      "linkedTaskIndices": [
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Sarah Langford",
+      "email": "sarah.langford@acmellc.com",
+      "company": "Acme LLC",
+      "professionalNotes": "Counsel, M&A",
+      "personalNotes": "Loves Italian food",
+      "sourceEmailNumber": 1
+    },
+    {
+      "name": "Emily Chen",
+      "email": "emily.chen@acmellc.com",
+      "company": "Acme LLC",
+      "professionalNotes": "Associate, M&A",
+      "personalNotes": "Taking maternity leave until December",
+      "sourceEmailNumber": 3
+    },
+    {
+      "name": "David Patel",
+      "email": "david.patel@helix.com",
+      "company": "Helix",
+      "professionalNotes": "General Counsel",
+      "personalNotes": null,
+      "sourceEmailNumber": 5
+    }
+  ],
+  "wikiEntities": [
+	{
+      "title": "Acme LLC",
+      "content": "Acme LLC is the buyer in the Helix acquisition. SmithSmith LLC serves as legal counsel to Acme. John Smith at SmithSmith is coordinating with Acme's in-house counsel, Emily Chen and Sarah Langford, to execute this deal.",
+      "category": "Companies",
+      "sourceEmailNumber": 1
+    },
+	{
+      "title": "Helix",
+      "content": "Helix is the acquisition target being acquired by Acme LLC. SmithSmith LLC represents Acme in this transaction. David Patel, General Counsel at Helix, is the main point of contact.",
+      "category": "Companies",
+      "sourceEmailNumber": 1
+    },
+    {
+      "title": "Helix Acquisition",
+      "content": "Acme LLC is in the process of acquiring Helix. John Smith at SmithSmith is leading the legal work on this acquisition, including reviewing and finalizing a Confidentiality Agreement with Helix.",
+      "category": "Projects",
+      "sourceEmailNumber": 1
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+<existing_names>
+  <client_matters_and_projects>Helix Acquisition | Project Sonar</client_matters_and_projects>
+</existing_names>
+<thread_context>
+EMAIL 1/7:
+From: Sarah Langford (sarah.langford@acmellc.com)
+To: John Smith (johnsmith@clevermore.onmicrosoft.com)
+CC: David Patel (david.patel@helix.com), Emily Chen (emily.chen@acmellc.com)
+Subject: Re: Helix Acquisition - Confidentiality Agreement
+Timestamp: 9/15/2025, 3:23:45 AM
+Content: Hi John,
+Thanks again for lunch last week! Loved that italian place.
+As discussed, please find attached the Confidentiality Agreement for the Helix acquisition. Per our discussion, I've included Helix's GC David Patel on this email.
+
+Please review the agreement and let me know if you have any questions or concerns. I'd like to get this finalized as soon as possible to keep the diligence process moving.
+Also, could you let me know if they have given us access to their background materials yet?
+
+Best regards,
+Sarah
+Counsel | Acme LLC
+---
+
+EMAIL 2/7:
+From: John Smith (johnsmith@clevermore.onmicrosoft.com)
+To: Sarah Langford (sarah.langford@acmellc.com)
+CC: David Patel (david.patel@helix.com), Emily Chen (emily.chen@acmellc.com)
+
+Timestamp: 9/15/2025, 4:35:22 AM
+Content: Hi Sarah,
+
+Thank you for sending over the Confidentiality Agreement. I've reviewed it and it looks good to me.
+
+I'll get this signed and send it back to you today. Please let me know if you need anything else from my end to keep this process moving forward.
+
+Best,
+John
+---
+
+EMAIL 3/7:
+From: Emily Chen (emily.chen@acmellc.com)
+To: John Smith (johnsmith@clevermore.onmicrosoft.com)
+CC: David Patel (david.patel@helix.com), Sarah Langford (sarah.langford@acmellc.com)
+
+Timestamp: 9/15/2025, 6:42:11 AM
+Content: Hi John,
+
+Just wanted to add that in Section 3 of the Confidentiality Agreement, the exclusions for information already in the public domain have been updated per Helix's requirements. Please make sure to review that section carefully.
+I am taking maternety leave next week until December so please direct any further concerns to Sarah Langford.
+
+Regards,
+Emily
+---
+
+EMAIL 4/7:
+From: John Smith (johnsmith@clevermore.onmicrosoft.com)
+To: Emily Chen (emily.chen@acmellc.com)
+CC: David Patel (david.patel@helix.com), Sarah Langford (sarah.langford@acmellc.com)
+
+Timestamp: 9/15/2025, 7:18:37 AM
+Content: Thanks Emily, I've reviewed Section 3 and the updates look good to me. I've signed the agreement and will get it over to David at Helix today.
+Best wishes with your maternity leave.
+Let me know if there's anything else I can do to keep this process moving forward.
+
+Best,
+John
+---
+
+EMAIL 5/7:
+From: David Patel (david.patel@helix.com)
+To: John Smith (johnsmith@clevermore.onmicrosoft.com)
+CC: Emily Chen (emily.chen@acmellc.com), Sarah Langford (sarah.langford@acmellc.com)
+
+Timestamp: 9/15/2025, 8:29:54 AM
+Content: Hi John,
+
+Thank you for getting the signed Confidentiality Agreement over so promptly. I've received it and it looks good on our end.
+
+As discussed, I'll work on getting the diligence materials ready for you and your team. Please let me know if you need anything else from us to keep this process moving forward.
+
+Regards,
+David
+---
+
+EMAIL 6/7:
+From: Sarah Langford (sarah.langford@acmellc.com)
+To: John Smith (johnsmith@clevermore.onmicrosoft.com)
+
+Timestamp: 9/15/2025, 9:41:28 AM
+Content: Hi John,
+
+Just following up to make sure you've had a chance to review the Confidentiality Agreement with Helix's GC David Patel. I'd like to get this finalized as soon as possible to keep the diligence process on track.
+
+Please let me know if you have any other questions or concerns.
+
+Best regards,
+Sarah
+---
+
+EMAIL 7/7:
+From: John Smith (johnsmith@clevermore.onmicrosoft.com)
+To: sarah.langford@acmellc.com
+Timestamp: 9/29/2025, 3:44:20 PM
+Content: Hi I actually am not done with this yet, something else came up and we need to reopen this topic, let's meet next thursday around lunchtime to discuss
+  John
+---
+TODAY: Wednesday, 2025-10-01
+</thread_context>
